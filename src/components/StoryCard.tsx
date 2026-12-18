@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import type { Article } from "../data/types";
 import { labelFor } from "../lib/content";
-import { Illustration } from "./Illustration";
+import { ArticleArt } from "./ArticleArt";
 
 export function StoryCard({
   article,
@@ -16,7 +16,7 @@ export function StoryCard({
   return (
     <article className={`story story-${variant}`}>
       <Link className="story-link" to={`/article/${article.slug}`}>
-        {variant === "grid" ? <Illustration id={article.illustration} label={article.artCaption} /> : null}
+        {variant === "grid" ? <ArticleArt article={article} /> : null}
         <p className="kicker">
           <span className={`badge ${article.badge === "РАССЛЕДОВАНИЕ" || article.badge === "ЭКСКЛЮЗИВ ПО ФАКСУ" ? "badge-strong" : ""}`}>
             {article.badge}
@@ -25,7 +25,7 @@ export function StoryCard({
         </p>
         <Title>{article.title}</Title>
         {variant === "strip" ? <blockquote className="card-quote">{article.pullQuote}</blockquote> : <p className="dek">{article.dek}</p>}
-        {variant === "lead" ? <Illustration id={article.illustration} label={article.artCaption} /> : null}
+        {variant === "lead" ? <ArticleArt article={article} eager /> : null}
         <p className="meta">
           {variant !== "grid" ? (
             <>

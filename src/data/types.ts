@@ -46,6 +46,8 @@ export interface Article {
   readingMinutes: number;
   place: string;
   illustration: IllustrationId;
+  /** Photo from public/photos, the same one as on the Instagram post. Falls back to the illustration. */
+  photo?: string;
   artCaption: string;
   pullQuote: string;
   sections: Section[];
