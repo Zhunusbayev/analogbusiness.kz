@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { Illustration } from "../components/Illustration";
+import { ArticleArt } from "../components/ArticleArt";
 import { Seo } from "../components/Seo";
 import { issue } from "../data/issue";
 import { FontSizeToggle } from "../font-size";
@@ -90,7 +90,7 @@ export function ArticlePage() {
         </span>
       </p>
       <figure>
-        <Illustration id={article.illustration} label={article.artCaption} />
+        <ArticleArt article={article} eager />
         <figcaption>{article.artCaption}</figcaption>
       </figure>
       <div className="prose">
