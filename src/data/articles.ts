@@ -24,6 +24,7 @@ export const articles: Article[] = [
     place: "Алматы",
     illustration: "tea",
     photo: "/photos/novogodnee-menyu.jpg",
+    partnerNote: "Партнёрский материал. Размещён по бартеру с Национальным белорусским центром, г.\u00a0Тараз.",
     artCaption: "Драники украинские, одна порция. Повар просил передать, что он из Мозыря.",
     pullQuote: "Что находится посередине, атлас не уточнял: там был сгиб.",
     placement: "lead",

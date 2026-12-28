@@ -48,6 +48,8 @@ export interface Article {
   illustration: IllustrationId;
   /** Photo from public/photos, the same one as on the Instagram post. Falls back to the illustration. */
   photo?: string;
+  /** Partner note under the standfirst, for barter or sponsored stories. */
+  partnerNote?: string;
   artCaption: string;
   pullQuote: string;
   sections: Section[];
