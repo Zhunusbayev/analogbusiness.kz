@@ -662,6 +662,15 @@ figcaption {
 
 .submit-fax:hover { background: var(--burgundy-deep); }
 
+.partner-note {
+  margin: 1rem 0 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--burgundy);
+  color: var(--burgundy);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+}
+
 .byline {
   display: flex;
   flex-direction: column;

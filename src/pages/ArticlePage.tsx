@@ -81,6 +81,7 @@ export function ArticlePage() {
       </p>
       <h1>{article.title}</h1>
       <p className="standfirst">{article.dek}</p>
+      {article.partnerNote ? <p className="partner-note">{article.partnerNote}</p> : null}
       <p className="byline">
         <span>
           {article.author}, {article.authorRole}

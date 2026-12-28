@@ -4,7 +4,7 @@ export const SITE = "https://analogbusiness.kz";
 
 export const issue = {
   number: 14,
-  dateLabel: "Воскресенье, 27 декабря 2026",
+  dateLabel: "Понедельник, 28 декабря 2026",
   cities: "Алматы — Астана",
   circulation: "Тираж: 1 экз. на принтере в бухгалтерии",
   name: "Аналоговый бизнес",
